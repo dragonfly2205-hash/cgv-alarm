@@ -7,7 +7,7 @@ TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = os.environ["CHAT_ID"]
 
 THEATER_CODE = "0058"       # CGV 대구
-TARGET_MOVIE = ["둠스데이" , "헥스" , "듄"  ] # 검색할 영화 키워드
+TARGET_MOVIE = ["어벤져스-둠스데이" ] # 검색할 영화 키워드
 DAYS_TO_CHECK = 14          # 오늘부터 14일 뒤까지 확인
 
 # 특별관 판별 키워드 (이 중 하나라도 포함되면 알림 발송)
